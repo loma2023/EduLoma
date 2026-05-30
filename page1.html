@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edu with Loma - دروس الرياضيات</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;900&display=swap">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body data-theme="dark">
+
+    <div class="ambient-glow bg-glow-1"></div>
+    <div class="ambient-glow bg-glow-2"></div>
+
+
+
+    <div class="app-container">
+
+        <aside class="sidebar-left">
+            <div class="sidebar-header">
+                <div class="avatar-box">
+                    <img src="My Picture.jpeg" alt="Avatar">
+                    <span class="notification-dot">3</span>
+                </div>
+                <div class="sys-actions">
+                    <button class="btn-sys" id="theme-toggle-btn" title="تبديل الوضع الافتراضي">
+                        <i class="fa-solid fa-moon" id="theme-icon"></i>
+                    </button>
+                    <button class="btn-sys"><i class="fa-regular fa-bell"></i></button>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="index.html" class="menu-link"><i class="fa-solid fa-house"></i>
+                    <span>الرئيسية</span></a>
+                <a href="page1.html" class="menu-link active"><i class="fa-solid fa-layer-group"></i>
+                    <span>المواد</span></a>
+                <a href="#" class="menu-link"><i class="fa-solid fa-graduation-cap"></i> <span>المراحل</span></a>
+                <a href="#" class="menu-link"><i class="fa-regular fa-file-lines"></i> <span>الامتحانات</span></a>
+                <a href="#" class="menu-link"><i class="fa-solid fa-notes-medical"></i> <span>ملخصات</span></a>
+                <a href="#" class="menu-link"><i class="fa-solid fa-book"></i> <span>مكتبة الكتب</span></a>
+                <a href="#" class="menu-link"><i class="fa-regular fa-heart"></i> <span>المفضلة</span></a>
+            </nav>
+
+            <div class="promo-card">
+                <i class="fa-solid fa-rocket"></i>
+                <p>حمل تطبيقنا الآن لتجربة أفضل!</p>
+                <button class="btn-promo">تحميل</button>
+            </div>
+        </aside>
+
+
+        <main class="main-content">
+
+            <header class="top-bar">
+                <div class="logo-area">
+                    <h1>Edu with Loma</h1>
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-right"></i> العودة للرئيسية</a>
+            </header>
+
+            <section class="subject-header-card">
+                <div class="sub-info">
+                    <h1>الرياضيات (Math)</h1>
+                    <div class="sub-stats">
+                        <span><i class="fa-solid fa-video"></i> 24 درس</span>
+                        <span><i class="fa-solid fa-clock"></i> 12 ساعة تدريبية</span>
+                        <span><i class="fa-solid fa-user-graduate"></i> الثانية ثانوي</span>
+                    </div>
+                </div>
+                <div class="progress-box-large">
+                    <div style="display:flex; justify-content:space-between; font-size:13px;">
+                        <span>إنجازك في المادة</span>
+                        <span style="color:var(--clr-cyan); font-weight:700;">65%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="curriculum-section">
+                <div class="unit-block">
+                    <div class="unit-title"><i class="fa-regular fa-folder-open"></i> الوحدة الأولى: الدوال الحقيقية
+                        ورسم المنحنيات</div>
+
+                    <a href="page2.html" class="lesson-row completed">
+                        <div class="lesson-right">
+                            <div class="play-icon-box"><i class="fa-solid fa-check"></i></div>
+                            <div class="lesson-meta">
+                                <h4>1. مفهوم الدوال وأنواعها الأساسية</h4>
+                                <span>مدة الدرس: 15:00 دقيقة</span>
+                            </div>
+                        </div>
+                        <div class="lesson-left">
+                            <span class="status-badge completed-bg">تمت المشاهدة</span>
+                            <i class="fa-solid fa-chevron-left" style="font-size:11px; opacity:0.3;"></i>
+                        </div>
+                    </a>
+
+                    <div class="lesson-row">
+                        <div class="lesson-right">
+                            <div class="play-icon-box"><i class="fa-solid fa-play"></i></div>
+                            <div class="lesson-meta">
+                                <h4>2. العمليات على الدوال وتركيب دالتين</h4>
+                                <span>مدة الدرس: 22:45 دقيقة</span>
+                            </div>
+                        </div>
+                        <div class="lesson-left">
+                            <span class="status-badge"
+                                style="background:rgba(157, 78, 221, 0.1); color:var(--clr-purple);">قيد الدراسة</span>
+                            <i class="fa-solid fa-chevron-left" style="font-size:11px; opacity:0.3;"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="unit-block">
+                    <div class="unit-title"><i class="fa-regular fa-folder-open"></i> الوحدة الثانية: الأسس
+                        واللوغاريتمات</div>
+
+                    <div class="lesson-row">
+                        <div class="lesson-right">
+                            <div class="play-icon-box"><i class="fa-solid fa-lock"></i></div>
+                            <div class="lesson-meta">
+                                <h4>1. الأسس الكسرية والمعادلات الأسية</h4>
+                                <span>مدة الدرس: 18:20 دقيقة</span>
+                            </div>
+                        </div>
+                        <div class="lesson-left">
+                            <span class="status-badge locked-bg">مغلق</span>
+                            <i class="fa-solid fa-chevron-left" style="font-size:11px; opacity:0.3;"></i>
+                        </div>
+                    </div>
+
+                    <a href="page2.html" class="lesson-row completed">
+                        <div class="lesson-right">
+                            <div class="play-icon-box"><i class="fa-solid fa-check"></i></div>
+                            <div class="lesson-meta">
+                                <h4>1. مفهوم الدوال وأنواعها الأساسية</h4>
+                                <span>مدة الدرس: 15:00 دقيقة</span>
+                            </div>
+                        </div>
+                        <div class="lesson-left">
+                            <span class="status-badge completed-bg">تمت المشاهدة</span>
+                            <i class="fa-solid fa-chevron-left" style="font-size:11px; opacity:0.3;"></i>
+                        </div>
+                    </a>
+
+                    <a href="page2.html" class="lesson-row completed">
+                        <div class="lesson-right">
+                            <div class="play-icon-box"><i class="fa-solid fa-check"></i></div>
+                            <div class="lesson-meta">
+                                <h4>1. مفهوم الدوال وأنواعها الأساسية</h4>
+                                <span>مدة الدرس: 15:00 دقيقة</span>
+                            </div>
+                        </div>
+                        <div class="lesson-left">
+                            <span class="status-badge completed-bg">تمت المشاهدة</span>
+                            <i class="fa-solid fa-chevron-left" style="font-size:11px; opacity:0.3;"></i>
+                        </div>
+                    </a>
+
+                    <a href="page2.html" class="lesson-row completed">
+                        <div class="lesson-right">
+                            <div class="play-icon-box"><i class="fa-solid fa-check"></i></div>
+                            <div class="lesson-meta">
+                                <h4>1. مفهوم الدوال وأنواعها الأساسية</h4>
+                                <span>مدة الدرس: 15:00 دقيقة</span>
+                            </div>
+                        </div>
+                        <div class="lesson-left">
+                            <span class="status-badge completed-bg">تمت المشاهدة</span>
+                            <i class="fa-solid fa-chevron-left" style="font-size:11px; opacity:0.3;"></i>
+                        </div>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+
+        <aside class="sidebar-right">
+            <div class="profile-card">
+                <div class="p-text">
+                    <span>مرحباً بك 👋</span>
+                    <h3>اسلام عبدالرحمن</h3>
+                </div>
+                <div class="p-avatar">
+                    <img src="My Picture.jpeg" alt="profile">
+                    <span class="p-online"></span>
+                </div>
+            </div>
+
+            <div class="stats-row">
+                <div class="stat-box o-i"><i class="fa-regular fa-file-lines"></i>
+                    <h3>12</h3>
+                    <p>الامتحانات</p>
+                </div>
+                <div class="stat-box p-i"><i class="fa-solid fa-play"></i>
+                    <h3>134</h3>
+                    <p>الدروس</p>
+                </div>
+                <div class="stat-box b-i"><i class="fa-solid fa-book-open"></i>
+                    <h3>27</h3>
+                    <p>المواد</p>
+                </div>
+            </div>
+
+            <div class="widget-box">
+                <div class="w-title"><i class="fa-solid fa-circle-notch"></i><span>تقدم اليوم</span></div>
+                <div class="circle-progress">
+                    <svg viewBox="0 0 36 36">
+                        <path class="circle-bg"
+                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <path class="circle-fill" stroke-dasharray="75, 100"
+                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                    </svg>
+                    <div class="circle-text">75%</div>
+                </div>
+                <p class="w-desc">أنت تقوم بعمل رائع! استمر ولا تتوقف</p>
+            </div>
+
+            <div class="widget-box">
+                <div class="w-title"><i class="fa-regular fa-folder-open"></i><span>مكتبة الملفات</span></div>
+                <div class="file-list">
+                    <div class="file-item">
+                        <i class="fa-solid fa-chevron-left f-arrow"></i>
+                        <div class="f-info">
+                            <h4>ملخص الوحدة الأولى</h4>
+                            <span>PDF - 2.4 MB</span>
+                        </div>
+                        <div class="f-icon-red"><i class="fa-regular fa-file-pdf"></i></div>
+                    </div>
+                    <div class="file-item">
+                        <i class="fa-solid fa-chevron-left f-arrow"></i>
+                        <div class="f-info">
+                            <h4>امتحانات 2024</h4>
+                            <span>PDF</span>
+                        </div>
+                        <div class="f-icon-red"><i class="fa-regular fa-file-pdf"></i></div>
+                    </div>
+                    <div class="file-item">
+                        <i class="fa-solid fa-chevron-left f-arrow"></i>
+                        <div class="f-info">
+                            <h4>قوانين الفيزياء ملخص</h4>
+                            <span>PDF</span>
+                        </div>
+                        <div class="f-icon-red"><i class="fa-regular fa-file-pdf"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quote-card">
+                <i class="fa-solid fa-quote-right" style="color:var(--clr-purple);"></i>
+                <p>لا تتوقف عندما تتعب، توقف عندما تنتهي!</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <div class="mobile-nav">
+        <a href="index.html"><i class="fa-solid fa-house"></i></a>
+        <a href="page1.html" class="active"><i class="fa-solid fa-layer-group"></i></a>
+        <a href="#"><i class="fa-solid fa-graduation-cap"></i></a>
+        <a href="#"><i class="fa-regular fa-file-lines"></i></a>
+        <a href="#"><i class="fa-solid fa-book"></i></a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const themeToggleBtn = document.getElementById('theme-toggle-btn');
+            const themeIcon = document.getElementById('theme-icon');
+            const body = document.body;
+
+            themeToggleBtn.addEventListener('click', () => {
+                const currentTheme = body.getAttribute('data-theme');
+
+                if (currentTheme === 'dark') {
+                    body.setAttribute('data-theme', 'light');
+                    themeIcon.className = 'fa-solid fa-sun';
+                    themeToggleBtn.style.color = 'var(--clr-purple)';
+                    themeToggleBtn.style.background = 'rgba(157, 78, 221, 0.1)';
+                } else {
+                    body.setAttribute('data-theme', 'dark');
+                    themeIcon.className = 'fa-solid fa-moon';
+                    themeToggleBtn.style.color = 'var(--clr-orange)';
+                    themeToggleBtn.style.background = 'rgba(255, 145, 0, 0.1)';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

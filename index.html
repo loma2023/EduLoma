@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edu with Loma</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;900&display=swap">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body data-theme="dark">
+
+    <div class="ambient-glow bg-glow-1"></div>
+    <div class="ambient-glow bg-glow-2"></div>
+
+    <div class="app-container">
+
+        <aside class="sidebar-left">
+            <div class="sidebar-header">
+                <div class="avatar-box">
+                    <img src="My Picture.jpeg" alt="Avatar">
+                    <span class="notification-dot">3</span>
+                </div>
+                <div class="sys-actions">
+                    <button class="btn-sys" id="theme-toggle-btn" title="تبديل الوضع الافتراضي">
+                        <i class="fa-solid fa-moon" id="theme-icon"></i>
+                    </button>
+                    <button class="btn-sys"><i class="fa-regular fa-bell"></i></button>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="index.html" class="menu-link active"><i class="fa-solid fa-house"></i>
+                    <span>الرئيسية</span></a>
+                <a href="page1.html" class="menu-link"><i class="fa-solid fa-layer-group"></i> <span>المواد</span></a>
+                <a href="#" class="menu-link"><i class="fa-solid fa-graduation-cap"></i> <span>المراحل</span></a>
+                <a href="#" class="menu-link"><i class="fa-regular fa-file-lines"></i> <span>الامتحانات</span></a>
+                <a href="#" class="menu-link"><i class="fa-solid fa-notes-medical"></i> <span>ملخصات</span></a>
+                <a href="#" class="menu-link"><i class="fa-solid fa-book"></i> <span>مكتبة الكتب</span></a>
+                <a href="#" class="menu-link"><i class="fa-regular fa-heart"></i> <span>المفضلة</span></a>
+            </nav>
+
+            <div class="promo-card">
+                <i class="fa-solid fa-rocket"></i>
+                <p>حمل تطبيقنا الآن لتجربة أفضل!</p>
+                <button class="btn-promo">تحميل</button>
+            </div>
+        </aside>
+
+
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="logo-area">
+                    <h1>Edu with Loma</h1>
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+            </header>
+
+            <section class="hero-banner">
+                <div class="hero-text">
+                    <h2>تعلم <span style="color: var(--clr-purple);">بذكاء</span>،<br>لا بجهد فقط!</h2>
+                    <p>كل الشروحات، الملخصات والامتحانات اللي هتحتاجها في مكان واحد منظم تماماً.</p>
+                    <button class="btn-hero">ابدأ الآن</button>
+                </div>
+                <div class="hero-img">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+            </section>
+
+            <section style="display: flex; flex-direction: column; gap:14px;">
+                <div class="section-title">
+                    <i class="fa-solid fa-book"></i>
+                    <span>المواد الدراسية </span>
+                </div>
+                <div class="grid-subjects">
+                    <a href="page1.html" class="card-subject c-blue">
+                        <div class="sub-icon">fx</div>
+                        <h3>الرياضيات</h3>
+                        <span>245 درس</span>
+                    </a>
+                    <div class="card-subject c-green">
+                        <div class="sub-icon"><i class="fa-solid fa-flask"></i></div>
+                        <h3>العلوم</h3>
+                        <span>189 درس</span>
+                    </div>
+                    <div class="card-subject c-purple">
+                        <div class="sub-icon">A</div>
+                        <h3>اللغة الإنجليزية</h3>
+                        <span>201 درس</span>
+                    </div>
+                    <div class="card-subject c-orange">
+                        <div class="sub-icon">أ</div>
+                        <h3>اللغة العربية</h3>
+                        <span>176 درس</span>
+                    </div>
+                    <div class="card-subject c-pink">
+                        <div class="sub-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                        <h3>الدراسات</h3>
+                        <span>142 درس</span>
+                    </div>
+                    <div class="card-subject c-cyan">
+                        <div class="sub-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>الفيزياء</h3>
+                        <span>155 درس</span>
+                    </div>
+                </div>
+            </section>
+
+            <section style="display: flex; flex-direction: column; gap:14px;">
+                <div class="section-title">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <span>استكمل من حيث توقفت</span>
+                </div>
+                <div class="grid-videos">
+                    <div class="card-video">
+                        <div class="thumb-box">
+                            <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?w=400" alt="thumb">
+                            <div class="v-play"><i class="fa-solid fa-play"></i></div>
+                            <span class="v-progress">75%</span>
+                        </div>
+                        <div class="video-info">
+                            <h4>الدوال - الجزء الأول</h4>
+                            <p>رياضيات - الثانية ثانوي</p>
+                        </div>
+                    </div>
+                    <div class="card-video">
+                        <div class="thumb-box">
+                            <img src="https://images.unsplash.com/photo-1617155093730-a8bf47be792d?w=400" alt="thumb">
+                            <div class="v-play"><i class="fa-solid fa-play"></i></div>
+                            <span class="v-progress">40%</span>
+                        </div>
+                        <div class="video-info">
+                            <h4>الروابط الكيميائية</h4>
+                            <p>علوم - الثالثة إعدادي</p>
+                        </div>
+                    </div>
+                    <div class="card-video">
+                        <div class="thumb-box">
+                            <div
+                                style="width:100%;height:100%;background:linear-gradient(135deg, #1b073e, #050411); display:flex; align-items:center; justify-content:center; font-weight:800; color:#fff;">
+                                Past Perfect</div>
+                            <div class="v-play"><i class="fa-solid fa-play"></i></div>
+                            <span class="v-progress">90%</span>
+                        </div>
+                        <div class="video-info">
+                            <h4>الماضي التام</h4>
+                            <p>إنجليزي - الثانية ثانوي</p>
+                        </div>
+                    </div>
+                    <div class="card-video">
+                        <div class="thumb-box">
+                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400" alt="thumb">
+                            <div class="v-play"><i class="fa-solid fa-play"></i></div>
+                            <span class="v-progress">60%</span>
+                        </div>
+                        <div class="video-info">
+                            <h4>الحرب العالمية الثانية</h4>
+                            <p>دراسات - الثانية ثانوي</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+
+        <aside class="sidebar-right">
+            <div class="profile-card">
+                <div class="p-text">
+                    <span>مرحباً بك 👋</span>
+                    <h3>اسلام عبدالرحمن</h3>
+                </div>
+                <div class="p-avatar">
+                    <img src="My Picture.jpeg" alt="profile">
+                    <span class="p-online"></span>
+                </div>
+            </div>
+
+            <div class="stats-row">
+                <div class="stat-box o-i"><i class="fa-regular fa-file-lines"></i>
+                    <h3>12</h3>
+                    <p>الامتحانات</p>
+                </div>
+                <div class="stat-box p-i"><i class="fa-solid fa-play"></i>
+                    <h3>134</h3>
+                    <p>الدروس</p>
+                </div>
+                <div class="stat-box b-i"><i class="fa-solid fa-book-open"></i>
+                    <h3>27</h3>
+                    <p>المواد</p>
+                </div>
+            </div>
+
+            <div class="widget-box">
+                <div class="w-title"><i class="fa-solid fa-circle-notch"></i><span>تقدم اليوم</span></div>
+                <div class="circle-progress">
+                    <svg viewBox="0 0 36 36">
+                        <path class="circle-bg"
+                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <path class="circle-fill" stroke-dasharray="75, 100"
+                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                    </svg>
+                    <div class="circle-text">75%</div>
+                </div>
+                <p class="w-desc">أنت تقوم بعمل رائع! استمر ولا تتوقف</p>
+            </div>
+
+            <div class="widget-box">
+                <div class="w-title"><i class="fa-regular fa-folder-open"></i><span>مكتبة الملفات</span></div>
+                <div class="file-list">
+                    <div class="file-item">
+                        <i class="fa-solid fa-chevron-left f-arrow"></i>
+                        <div class="f-info">
+                            <h4>ملخص الوحدة الأولى</h4>
+                            <span>PDF - 2.4 MB</span>
+                        </div>
+                        <div class="f-icon-red"><i class="fa-regular fa-file-pdf"></i></div>
+                    </div>
+                    <div class="file-item">
+                        <i class="fa-solid fa-chevron-left f-arrow"></i>
+                        <div class="f-info">
+                            <h4>امتحانات 2024</h4>
+                            <span>PDF</span>
+                        </div>
+                        <div class="f-icon-red"><i class="fa-regular fa-file-pdf"></i></div>
+                    </div>
+                    <div class="file-item">
+                        <i class="fa-solid fa-chevron-left f-arrow"></i>
+                        <div class="f-info">
+                            <h4>قوانين الفيزياء ملخص</h4>
+                            <span>PDF</span>
+                        </div>
+                        <div class="f-icon-red"><i class="fa-regular fa-file-pdf"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quote-card">
+                <i class="fa-solid fa-quote-right" style="color:var(--clr-purple);"></i>
+                <p>لا تتوقف عندما تتعب، توقف عندما تنتهي!</p>
+            </div>
+        </aside>
+
+
+    </div>
+
+
+
+    <div class="mobile-nav">
+        <a href="index.html" class="active"><i class="fa-solid fa-house"></i></a>
+        <a href="page1.html"><i class="fa-solid fa-layer-group"></i></a>
+        <a href="#"><i class="fa-solid fa-graduation-cap"></i></a>
+        <a href="#"><i class="fa-regular fa-file-lines"></i></a>
+        <a href="#"><i class="fa-solid fa-book"></i></a>
+    </div>
+
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const themeToggleBtn = document.getElementById('theme-toggle-btn');
+            const themeIcon = document.getElementById('theme-icon');
+            const body = document.body;
+
+            // كود التحويل التلقائي عند الضغط على الزرار
+            themeToggleBtn.addEventListener('click', () => {
+                const currentTheme = body.getAttribute('data-theme');
+
+                if (currentTheme === 'dark') {
+                    // التحويل للوضع الفاتح
+                    body.setAttribute('data-theme', 'light');
+                    themeIcon.className = 'fa-solid fa-sun'; // تغيير الأيقونة لشمس
+                    themeToggleBtn.style.color = 'var(--clr-purple)';
+                    themeToggleBtn.style.background = 'rgba(157, 78, 221, 0.1)';
+                } else {
+                    // العودة للوضع الداكن
+                    body.setAttribute('data-theme', 'dark');
+                    themeIcon.className = 'fa-solid fa-moon'; // تغيير الأيقونة لقمر
+                    themeToggleBtn.style.color = 'var(--clr-orange)';
+                    themeToggleBtn.style.background = 'rgba(255, 145, 0, 0.1)';
+                }
+            });
+
+            // كود الحفاظ على التفاعل للمنيو الجانبية والسفلية
+            const links = document.querySelectorAll('.menu-link, .mobile-nav a');
+            links.forEach(link => {
+                link.addEventListener('click', function () {
+                    links.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

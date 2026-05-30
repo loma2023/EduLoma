@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edu with Loma - دروس الرياضيات</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;900&display=swap">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body data-theme="dark">
+
+    <div class="ambient-glow bg-glow-1"></div>
+    <div class="ambient-glow bg-glow-2"></div>
+
+
+
+    <div class="app-container">
+
+        <aside class="sidebar-left">
+            <div class="sidebar-header">
+                <div class="avatar-box">
+                    <img src="My Picture.jpeg" alt="Avatar">
+                    <span class="notification-dot">3</span>
+                </div>
+                <div class="sys-actions">
+                    <button class="btn-sys" id="theme-toggle-btn" title="تبديل الوضع الافتراضي">
+                        <i class="fa-solid fa-moon" id="theme-icon"></i>
+                    </button>
+                    <button class="btn-sys"><i class="fa-regular fa-bell"></i></button>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="index.html" class="menu-link"><i class="fa-solid fa-house"></i>
+                    <span>الرئيسية</span></a>
+                <a href="page1.html" class="menu-link active"><i class="fa-solid fa-layer-group"></i>
+                    <span>المواد</span></a>
+                <a href="#" class="menu-link"><i class="fa-solid fa-graduation-cap"></i> <span>المراحل</span></a>
+                <a href="#" class="menu-link"><i class="fa-regular fa-file-lines"></i> <span>الامتحانات</span></a>
+                <a href="#" class="menu-link"><i class="fa-solid fa-notes-medical"></i> <span>ملخصات</span></a>
+                <a href="#" class="menu-link"><i class="fa-solid fa-book"></i> <span>مكتبة الكتب</span></a>
+                <a href="#" class="menu-link"><i class="fa-regular fa-heart"></i> <span>المفضلة</span></a>
+            </nav>
+
+            <div class="promo-card">
+                <i class="fa-solid fa-rocket"></i>
+                <p>حمل تطبيقنا الآن لتجربة أفضل!</p>
+                <button class="btn-promo">تحميل</button>
+            </div>
+        </aside>
+
+
+        <main class="main-content">
+
+            <header class="top-bar">
+                <div class="logo-area">
+                    <h1>Edu with Loma</h1>
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-right"></i> العودة للرئيسية</a>
+            </header>
+
+            <!-- مشغل الفيديو الذكي (يمكنك استبدال رابط الـ src بأي فيديو تريده من يوتيوب أو vimeo) -->
+            <div class="video-wrapper">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/PbTFz81bpHI?si=Njbg1g2ljKtpwNSJ"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- تفاصيل وبيانات الدرس -->
+            <div class="lesson-info-box">
+                <div class="lesson-badge"><i class="fa-solid fa-circle-check"></i> تمت المشاهدة</div>
+                <h1 class="lesson-title">1. مفهوم الدوال وأنواعها الأساسية</h1>
+                <div class="lesson-meta">مادة الرياضيات (Math) &bull; الوحدة الأولى &bull; مدة الشرح: 15:00 دقيقة</div>
+            </div>
+
+            <!-- قسم التقويم والأسئلة التفاعلية التابع للدرس -->
+            <div class="quiz-section">
+                <div class="quiz-header">
+                    <h2><i class="fa-solid fa-list-check"></i> اختبر نفسك على هذا الدرس</h2>
+                </div>
+
+                <form id="quizForm">
+                    <!-- السؤال الأول -->
+                    <div class="question-card" data-correct="ب">
+                        <div class="question-text">س1: إذا كانت د(س) = س² + 3، فإن قيمة د(2) تساوي:</div>
+                        <div class="options-list">
+                            <label class="option-item">
+                                <input type="radio" name="q1" value="أ" style="display:none;"> أ) 5
+                            </label>
+                            <label class="option-item">
+                                <input type="radio" name="q1" value="ب" style="display:none;"> ب) 7
+                            </label>
+                            <label class="option-item">
+                                <input type="radio" name="q1" value="ج" style="display:none;"> ج) 4
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- السؤال الثاني -->
+                    <div class="question-card" data-correct="أ">
+                        <div class="question-text">س2: أي من الدوال التالية تعتبر دالة خطية؟</div>
+                        <div class="options-list">
+                            <label class="option-item">
+                                <input type="radio" name="q2" value="أ" style="display:none;"> أ) د(س) = 2س + 1
+                            </label>
+                            <label class="option-item">
+                                <input type="radio" name="q2" value="ب" style="display:none;"> ب) د(س) = س²
+                            </label>
+                            <label class="option-item">
+                                <input type="radio" name="q2" value="ج" style="display:none;"> ج) د(س) = 5 / س
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="quiz-actions">
+                        <button type="submit" class="btn-submit-quiz">تصحيح الإجابات</button>
+                    </div>
+                </form>
+
+                <!-- صندوق عرض النتيجة التفاعلي -->
+                <div class="result-box" id="resultBox">
+                    <div class="result-title">🎯 أحسنت! تم تصحيح الاختبار</div>
+                    <div class="result-score" id="resultScore">لقد حصلت على 0 من 2</div>
+                </div>
+            </div>
+
+        </main>
+
+
+        <aside class="sidebar-right">
+            <div class="profile-card">
+                <div class="p-text">
+                    <span>مرحباً بك 👋</span>
+                    <h3>اسلام عبدالرحمن</h3>
+                </div>
+                <div class="p-avatar">
+                    <img src="My Picture.jpeg" alt="profile">
+                    <span class="p-online"></span>
+                </div>
+            </div>
+
+            <div class="stats-row">
+                <div class="stat-box o-i"><i class="fa-regular fa-file-lines"></i>
+                    <h3>12</h3>
+                    <p>الامتحانات</p>
+                </div>
+                <div class="stat-box p-i"><i class="fa-solid fa-play"></i>
+                    <h3>134</h3>
+                    <p>الدروس</p>
+                </div>
+                <div class="stat-box b-i"><i class="fa-solid fa-book-open"></i>
+                    <h3>27</h3>
+                    <p>المواد</p>
+                </div>
+            </div>
+
+            <div class="widget-box">
+                <div class="w-title"><i class="fa-solid fa-circle-notch"></i><span>تقدم اليوم</span></div>
+                <div class="circle-progress">
+                    <svg viewBox="0 0 36 36">
+                        <path class="circle-bg"
+                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <path class="circle-fill" stroke-dasharray="75, 100"
+                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                    </svg>
+                    <div class="circle-text">75%</div>
+                </div>
+                <p class="w-desc">أنت تقوم بعمل رائع! استمر ولا تتوقف</p>
+            </div>
+
+            <div class="widget-box">
+                <div class="w-title"><i class="fa-regular fa-folder-open"></i><span>مكتبة الملفات</span></div>
+                <div class="file-list">
+                    <div class="file-item">
+                        <i class="fa-solid fa-chevron-left f-arrow"></i>
+                        <div class="f-info">
+                            <h4>ملخص الوحدة الأولى</h4>
+                            <span>PDF - 2.4 MB</span>
+                        </div>
+                        <div class="f-icon-red"><i class="fa-regular fa-file-pdf"></i></div>
+                    </div>
+                    <div class="file-item">
+                        <i class="fa-solid fa-chevron-left f-arrow"></i>
+                        <div class="f-info">
+                            <h4>امتحانات 2024</h4>
+                            <span>PDF</span>
+                        </div>
+                        <div class="f-icon-red"><i class="fa-regular fa-file-pdf"></i></div>
+                    </div>
+                    <div class="file-item">
+                        <i class="fa-solid fa-chevron-left f-arrow"></i>
+                        <div class="f-info">
+                            <h4>قوانين الفيزياء ملخص</h4>
+                            <span>PDF</span>
+                        </div>
+                        <div class="f-icon-red"><i class="fa-regular fa-file-pdf"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quote-card">
+                <i class="fa-solid fa-quote-right" style="color:var(--clr-purple);"></i>
+                <p>لا تتوقف عندما تتعب، توقف عندما تنتهي!</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <div class="mobile-nav">
+        <a href="index.html"><i class="fa-solid fa-house"></i></a>
+        <a href="page1.html" class="active"><i class="fa-solid fa-layer-group"></i></a>
+        <a href="#"><i class="fa-solid fa-graduation-cap"></i></a>
+        <a href="#"><i class="fa-regular fa-file-lines"></i></a>
+        <a href="#"><i class="fa-solid fa-book"></i></a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const themeToggleBtn = document.getElementById('theme-toggle-btn');
+            const themeIcon = document.getElementById('theme-icon');
+            const body = document.body;
+
+            themeToggleBtn.addEventListener('click', () => {
+                const currentTheme = body.getAttribute('data-theme');
+
+                if (currentTheme === 'dark') {
+                    body.setAttribute('data-theme', 'light');
+                    themeIcon.className = 'fa-solid fa-sun';
+                    themeToggleBtn.style.color = 'var(--clr-purple)';
+                    themeToggleBtn.style.background = 'rgba(157, 78, 221, 0.1)';
+                } else {
+                    body.setAttribute('data-theme', 'dark');
+                    themeIcon.className = 'fa-solid fa-moon';
+                    themeToggleBtn.style.color = 'var(--clr-orange)';
+                    themeToggleBtn.style.background = 'rgba(255, 145, 0, 0.1)';
+                }
+            });
+        });
+
+
+
+        // 1. تفعيل اختيار الخيار عند الضغط عليه
+        document.querySelectorAll('.option-item').forEach(item => {
+            item.addEventListener('click', function () {
+                // إزالة التحديد من باقي الخيارات في نفس السؤال
+                this.parentElement.querySelectorAll('.option-item').forEach(el => el.classList.remove('selected'));
+                // تحديد الخيار الحالي
+                this.classList.add('selected');
+                // التأكد من عمل check للـ input المخفي
+                this.querySelector('input').checked = true;
+            });
+        });
+
+        // 2. كود التصحيح عند الضغط على زر التصحيح
+        document.getElementById('quizForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            let score = 0;
+            const questions = document.querySelectorAll('.question-card');
+
+            questions.forEach(q => {
+                const correctAnswer = q.getAttribute('data-correct');
+                const selectedOption = q.querySelector('.option-item.selected');
+                const selectedInput = q.querySelector('input[type="radio"]:checked');
+
+                // إعادة تصفير الألوان
+                q.querySelectorAll('.option-item').forEach(opt => {
+                    opt.classList.remove('correct', 'wrong');
+                });
+
+                // تلوين الإجابة الصحيحة (بالأخضر)
+                q.querySelectorAll('.option-item').forEach(opt => {
+                    if (opt.querySelector('input').value === correctAnswer) {
+                        opt.classList.add('correct');
+                    }
+                });
+
+                // التحقق من الاختيار
+                if (selectedInput) {
+                    if (selectedInput.value === correctAnswer) {
+                        score++;
+                    } else {
+                        selectedOption.classList.add('wrong'); // تلوين إجابة الطالب (بالأحمر)
+                    }
+                }
+            });
+
+            // عرض النتيجة
+            const resultBox = document.getElementById('resultBox');
+            document.getElementById('resultScore').innerText = `لقد حصلت على ${score} من ${questions.length}`;
+            resultBox.style.display = 'block';
+            resultBox.scrollIntoView({ behavior: 'smooth' });
+        });
+
+
+    </script>
+</body>
+
+</html>
